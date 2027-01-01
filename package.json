@@ -21,14 +21,14 @@
     "routeb": "tsx scripts/routeb.ts"
   },
   "devDependencies": {
-    "@playwright/test": "^1.65.1",
-    "@types/node": "^26.6.6",
-    "@vitest/coverage-v8": "^5.1.0",
-    "tsx": "^4.19.0",
-    "typescript": "^7.0.2",
-    "vitest": "^5.1.0"
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "@vitest/coverage-v8": "^5.1.2",
+    "tsx": "^4.23.18",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
   },
   "dependencies": {
-    "viem": "^2.57.18"
+    "viem": "^2.58.16"
   }
 }
